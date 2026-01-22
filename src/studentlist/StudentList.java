@@ -9,7 +9,7 @@ package studentlist;
  * @author User01
  */
 public class StudentList {
-
+ 
     /**
      * @param args the command line arguments
      */
@@ -27,7 +27,7 @@ public class StudentList {
         s3.setName("khan");
         s3.setSid(3);
         list[0] = s1;
-        list[1] = s2;
+//        list[1] = s2;
         list[2] = s3; //stores objects in array
         for (int i = 0; i < list.length; i++) {
             System.out.println(list[i]);
